@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EntropyBounds.GlueG.Certs.CL3B6SC.set_ineq_prod",
+    "EntropyBounds.GlueG.Certs.CL3B6SC.set_ineq'",
+    "EntropyBounds.GlueG.Certs.CL3B6SC.ap_differences_pos_card_le_int",
+    "EntropyBounds.GlueG.Certs.CL3B6SC.lambda_sum",
+    "EntropyBounds.GlueZ.Certs.C3BALL.lambda_sum",
+    "EntropyBounds.GlueZ.Certs.C3BALL.thm12_set"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

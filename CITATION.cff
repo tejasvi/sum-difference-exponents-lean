@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the paper and Kleinwaks' work."
+title: "Certified upper bounds for two sum-difference exponents, in Lean"
+authors:
+  - family-names: Tomar
+    given-names: Tejasvi Singh
+    orcid: "https://orcid.org/0000-0003-4668-3639"
+license: Apache-2.0
+repository-code: "https://github.com/tejasvi/sum-difference-exponents-lean"
+preferred-citation:
+  type: article
+  title: "Certified upper bounds for two sum-difference exponents"
+  authors:
+    - family-names: Tomar
+      given-names: Tejasvi Singh
+      orcid: "https://orcid.org/0000-0003-4668-3639"
+  doi: 10.5281/zenodo.23509963
+  year: 2026
+  publisher:
+    name: Zenodo
+references:
+  - type: software
+    title: "Improved sum–difference inequalities in abelian groups"
+    authors:
+      - family-names: Kleinwaks
+        given-names: Logan J.
+    repository-code: "https://github.com/kleinwaks/sum-difference"
+    doi: 10.5281/zenodo.23200803
